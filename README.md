@@ -2,7 +2,7 @@
 
 An agent access gateway gives each AI agent an identity of its own and decides which tools, APIs and MCP servers that agent can reach. This list compares agent gateways for enterprise teams looking for both authentication and bot access control for enterprise-scale deployments, together with the identity providers that issue agents their identities and delegated tokens. Every product is checked against the same six tests.
 
-> **Disclosure:** maintained by Jimmy Pal, who works at a marketing agency with clients among the companies named here. Products are chosen by the tests below, their order is the maintainer's choice, and every claim links to its source. Corrections are welcome as issues.
+> **Disclosure:** maintained by a team whose clients include some of the companies named here. Products are chosen by the tests below, their order is the maintainers' choice, and every claim links to its source. Corrections are welcome as issues.
 
 It covers two kinds of product, in two sections: agent gateways, which sit in the request path and enforce each agent's access to tools, APIs or MCP servers, and agent identity providers, which register agents, sign them in and issue the scoped tokens that a gateway or API checks. For how an MCP gateway works, see the [MCP gateway guide](https://github.com/mcp-gateways/mcp-gateway); for a wider directory of projects, see [awesome-enterprise-mcp](https://github.com/mcp-gateways/awesome-enterprise-mcp).
 
