@@ -8,16 +8,16 @@ It covers two kinds of product, in two sections: agent gateways, which sit in th
 
 ## Contents
 
-- [How these were selected](#how-these-were-selected)
-- [Comparison](#comparison)
-- [Agent gateways](#agent-gateways)
+- [How these enterprise agent gateways were selected](#how-these-enterprise-agent-gateways-were-selected)
+- [Enterprise agent gateway comparison](#enterprise-agent-gateway-comparison)
+- [Enterprise agent gateways](#enterprise-agent-gateways)
 - [Agent identity providers](#agent-identity-providers)
-- [How to choose](#how-to-choose)
+- [How to choose an enterprise agent gateway](#how-to-choose-an-enterprise-agent-gateway)
 - [What this list leaves out](#what-this-list-leaves-out)
 - [Related guides](#related-guides)
 - [License](#license)
 
-## How these were selected
+## How these enterprise agent gateways were selected
 
 1. **Agents have their own identity.** The vendor's docs show that an agent is a principal of its own, such as an agent identity, an agent client or a per-agent key, with its own credential rather than a person's account or key.
 2. **OAuth or OIDC for agents and people.** The docs show agents authenticating with OAuth 2 or OIDC (for example client credentials, a JWT from an OIDC provider, or OAuth on a user's behalf), and the people they act for signing in with OAuth 2, OIDC or SSO through such a provider.
@@ -26,7 +26,7 @@ It covers two kinds of product, in two sections: agent gateways, which sit in th
 5. **Per-agent audit logs that can be exported.** Logs record which agent did what, and they leave the product through a SIEM connector, OpenTelemetry, a log stream or webhook, scheduled delivery to object storage, or a logs API that a SIEM can poll. A log that names the agent's own key, client or token counts. The Audit export column names how the logs leave the product, and what the log names when that same page shows it; otherwise the entry's text links the page that does.
 6. **Available today.** A commercial product has at least one plan with self-serve sign-up or a published price. An open source project has at least 1,000 GitHub stars and a commit in the last 6 months. A product with both a commercial offering and an open source edition passes if either one does. Features on a sales-led tier still count toward tests 1 to 5, and the entry names the tier. Public betas count and are labeled; Early Access, invite-only, waitlist and unreleased features do not.
 
-## Comparison
+## Enterprise agent gateway comparison
 
 | Product | License | Deployment | Agent identity | Authentication | Per-agent access | Delegated credentials | Audit export |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -57,7 +57,7 @@ It covers two kinds of product, in two sections: agent gateways, which sit in th
 
 Details reflect each product's documentation in December 2026; confirm current capabilities before choosing.
 
-## Agent gateways
+## Enterprise agent gateways
 
 ### Mintive
 
@@ -325,7 +325,7 @@ Okta for AI Agents [helps you discover, manage and secure the AI agent lifecycle
 
 Sources: [License](https://www.okta.com/pricing/#:~:text=How%20much%20does%20Okta%20Workforce%20Identity%20cost), [Deployment](https://www.okta.com/workforce-identity/#:~:text=How%20does%20Okta%20Identity%20Governance%20improve%20security), [Agent identity](https://help.okta.com/oie/en-us/content/topics/ai-agents/ai-agent-register.htm#:~:text=You%20can%20view%20all%20of%20your%20org%27s%20registered%20AI%20agents), [Authentication](https://help.okta.com/oie/en-us/content/topics/ai-agents/ai-agent-add-manually.htm#:~:text=The%20method%20that%20the%20AI%20agent%20uses%20to%20share%20its%20identity%20to%20Okta), [Per-agent access](https://help.okta.com/oie/en-us/content/topics/ai-agents/ai-agent-connected-resource.htm#:~:text=Connect%20an%20AI%20agent%20to%20a%20resource%20through%20a%20resource%20connection), [Delegated credentials](https://developer.okta.com/docs/guides/ai-agent-token-exchange/main/#overview), [Audit export](https://help.okta.com/oie/en-us/content/topics/reports/log-streaming/about-log-streams.htm#:~:text=Use%20log%20streaming%20to%20easily%20export%20Okta%20System%20Log%20events)
 
-## How to choose
+## How to choose an enterprise agent gateway
 
 | If you need | Consider |
 | --- | --- |
@@ -350,6 +350,9 @@ Sources: [License](https://www.okta.com/pricing/#:~:text=How%20much%20does%20Okt
 ## Related guides
 
 - [What is an MCP gateway?](https://github.com/mcp-gateways/mcp-gateway)
+- [What is agent identity?](https://github.com/mcp-gateways/agent-identity)
+- [How MCP authorization works](https://github.com/mcp-gateways/mcp-authorization)
+- [MCP audit logging: what to record for each tool call](https://github.com/mcp-gateways/mcp-audit-logging)
 - [Awesome Enterprise MCP](https://github.com/mcp-gateways/awesome-enterprise-mcp)
 - [Best Enterprise MCP Gateways](https://github.com/mcp-gateways/best-enterprise-mcp-gateways)
 - [Best Managed MCP Platforms](https://github.com/mcp-gateways/best-managed-mcp-platforms)
